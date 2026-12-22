@@ -122,13 +122,18 @@ def positions():
     return out
 
 def tick(st, flatten=False):
+    now = datetime.now(timezone.utc)
     acct = api("/v1/account")
     equity = float(acct.get("equity") or acct.get("cash") or acct.get("balance") or 0)
     if equity <= 0:
         log("equity unavailable", {k: acct.get(k) for k in list(acct)[:8]})
         return
+    if ASSET == "stock" and not flatten:
+        mins = now.hour * 60 + now.minute
+        if now.weekday() >= 5 or not (14 * 60 + 30 <= mins < 21 * 60):
+            log("stock session closed, skip tick")
+            return
     pos = positions()
-    now = datetime.now(timezone.utc)
     remaining = (DEADLINE - now).total_seconds()
     for sym in SYMBOLS:
         price, mom = momentum(sym)
