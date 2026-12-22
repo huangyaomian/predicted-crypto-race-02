@@ -45,6 +45,7 @@ otherwise, a fill-count safeguard with small tagged round trips, and a full
 flatten 25 minutes before the deadline. Live bot: `python/race_bot.py`
 (paper trading on predicted.gg, orders tagged mf1.<commit8>.<n>).
 
-[![make.fun](https://make.fun/badge/predicted-crypto-race-02.svg?owner=huangyaomian&repo=predicted-crypto-race-02&utm_source=github&utm_medium=badge&utm_campaign=predicted-crypto-race-02)](https://make.fun/c/predicted-crypto-race-02?utm_source=github&utm_medium=badge&utm_campaign=predicted-crypto-race-02)
-[![rank](https://make.fun/badge/predicted-crypto-race-02/rank.svg?owner=huangyaomian&repo=predicted-crypto-race-02&utm_source=github&utm_medium=badge&utm_campaign=predicted-crypto-race-02)](https://make.fun/c/predicted-crypto-race-02?utm_source=github&utm_medium=badge&utm_campaign=predicted-crypto-race-02)
-[![reward](https://make.fun/badge/predicted-crypto-race-02/reward.svg?owner=huangyaomian&repo=predicted-crypto-race-02&utm_source=github&utm_medium=badge&utm_campaign=predicted-crypto-race-02)](https://make.fun/c/predicted-crypto-race-02?utm_source=github&utm_medium=badge&utm_campaign=predicted-crypto-race-02)
+
+[![make.fun · predicted-crypto-race-02](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/huangyaomian/predicted-crypto-race-02/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/huangyaomian/predicted-crypto-race-02/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
